@@ -31,7 +31,7 @@ export function About() {
             </h2>
             <p className="text-[0.96rem] color-[var(--mid)] leading-[1.92] mb-6">
               <span className="font-display text-[4rem] float-left leading-[0.75] mr-1 mt-1 text-[var(--lime)]">M</span>
-              y name is Damilare and most people in the industry know me as <strong className="text-[var(--txt)] font-medium">Cybernuel</strong>. I got into technology because I genuinely wanted to understand how things work and, more importantly, how they can go wrong. That curiosity pulled me toward security, where understanding the attacker's perspective turns out to be one of the most useful skills a defender can have.
+              y name is Emmanuel Damilare Adegbite and most people in the industry know me as <strong className="text-[var(--txt)] font-medium">Cybernuel</strong>. I got into technology because I genuinely wanted to understand how things work and, more importantly, how they can go wrong. That curiosity pulled me toward security, where understanding the attacker's perspective turns out to be one of the most useful skills a defender can have.
             </p>
             <p className="text-[0.96rem] color-[var(--mid)] leading-[1.92] mb-6">
               I started my career in Nigeria, working across cybersecurity and network security for several years before coming to the UK to complete my <strong className="text-[var(--txt)] font-medium">MSc in Cybersecurity at Edinburgh Napier University</strong>. That move sharpened a lot of things — not just technically, but in terms of how I collaborate in cross-functional teams, how I communicate under pressure and how I translate complex findings into language that actually helps people make decisions.

@@ -18,7 +18,9 @@ export function Experience() {
         "Support incident response from initial containment right through to evidence collection and writing the first investigation report for handover to senior analysts",
         "Keep IDS/IPS rules and firewall policies current as the threat landscape changes, feeding emerging intelligence back into detection logic to reduce gaps",
         "Produce clear security dashboards and written reports so clients and internal stakeholders always understand what is happening and what action is being taken",
-        "Work alongside internal IT teams to implement security controls and close vulnerabilities identified during assessments, improving the overall security posture of each client environment"
+        "Work alongside internal IT teams to implement security controls and close vulnerabilities identified during assessments, improving the overall security posture of each client environment",
+        "Use Microsoft Sentinel as part of the day to day monitoring workflow, building and refining analytics rules to surface threats that might otherwise sit quietly in the noise of a busy environment.",
+        "Work with Microsoft Defender for Endpoint to investigate endpoint alerts, review device timelines and take action on threats that have made it past the perimeter, whether that means isolating a device, running a live response session or escalating with a full picture of what happened."
       ]
     },
     {
@@ -42,7 +44,7 @@ export function Experience() {
     },
     {
       role: "Cybersecurity Analyst Intern",
-      company: "Hacksecure · United Kingdom",
+      company: "Hacksecure, UK",
       period: "March 2025 to June 2025",
       badge: "CYBER",
       badgeClass: "bcyber",
@@ -56,7 +58,7 @@ export function Experience() {
     },
     {
       role: "International Student Ambassador",
-      company: "Edinburgh Napier University · Edinburgh, United Kingdom",
+      company: "Edinburgh Napier University, UK",
       period: "November 2024 to November 2025",
       badge: "COMMS",
       badgeClass: "bit",
@@ -74,7 +76,7 @@ export function Experience() {
     },
     {
       role: "Customer Service Representative",
-      company: "William Hill · Edinburgh, United Kingdom",
+      company: "William Hill, Edinburgh, UK",
       period: "September 2024 to February 2026",
       badge: "CX",
       badgeClass: "bcx",
@@ -128,7 +130,7 @@ export function Experience() {
     },
     {
       role: "Network Security Intern",
-      company: "Aero Contractors of Nigeria · Lagos, Nigeria",
+      company: "Aero Contractors of Nigeria, Lagos, Nigeria",
       period: "February 2017 to October 2019",
       badge: "NETWORK",
       badgeClass: "bit",

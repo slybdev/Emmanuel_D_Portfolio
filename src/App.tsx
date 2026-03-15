@@ -104,7 +104,9 @@ export default function App() {
         "Support incident response from initial containment right through to evidence collection and writing the first investigation report for handover to senior analysts",
         "Keep IDS/IPS rules and firewall policies current as the threat landscape changes, feeding emerging intelligence back into detection logic to reduce gaps",
         "Produce clear security dashboards and written reports so clients and internal stakeholders always understand what is happening and what action is being taken",
-        "Work alongside internal IT teams to implement security controls and close vulnerabilities identified during assessments, improving the overall security posture of each client environment"
+        "Work alongside internal IT teams to implement security controls and close vulnerabilities identified during assessments, improving the overall security posture of each client environment",
+        "Use Microsoft Sentinel as part of the day to day monitoring workflow, building and refining analytics rules to surface threats that might otherwise sit quietly in the noise of a busy environment.",
+        "Work with Microsoft Defender for Endpoint to investigate endpoint alerts, review device timelines and take action on threats that have made it past the perimeter, whether that means isolating a device, running a live response session or escalating with a full picture of what happened."
       ]
     },
     {
@@ -128,7 +130,7 @@ export default function App() {
     },
     {
       role: "Cyber Analyst Intern",
-      company: "Hacksecure",
+      company: "Hacksecure, UK",
       badge: "CYBER",
       badgeClass: "bcyber",
       period: "March 2025 to June 2025",
@@ -142,7 +144,7 @@ export default function App() {
     },
     {
       role: "Student Ambassador",
-      company: "Edinburgh Napier University",
+      company: "Edinburgh Napier University, UK",
       badge: "COMMS",
       badgeClass: "bit",
       period: "November 2024 to November 2025",
@@ -160,7 +162,7 @@ export default function App() {
     },
     {
       role: "Customer Service Rep",
-      company: "William Hill",
+      company: "William Hill, Edinburgh, UK",
       badge: "CX",
       badgeClass: "bcx",
       period: "September 2024 to February 2026",
@@ -214,7 +216,7 @@ export default function App() {
     },
     {
       role: "Network Security Intern",
-      company: "Aero Contractors",
+      company: "Aero Contractors of Nigeria, Lagos, Nigeria",
       badge: "NETWORK",
       badgeClass: "bit",
       period: "February 2017 to October 2019",
@@ -322,7 +324,7 @@ export default function App() {
             <div className="aboutcopy reveal">
               <div className="slabel">Who I Am</div>
               <h2>The person<br />behind the screen</h2>
-              <p className="dropcap">My name is Emmanuel and most people in the industry know me as <strong>Cybernuel</strong>. I got into technology because I genuinely wanted to understand how things work and, more importantly, how they can go wrong. That curiosity pulled me toward security, where understanding the attacker's perspective turns out to be one of the most useful skills a defender can have.</p>
+              <p className="dropcap">My name is Emmanuel Damilare Adegbite and most people in the industry know me as <strong>Cybernuel</strong>. I got into technology because I genuinely wanted to understand how things work and, more importantly, how they can go wrong. That curiosity pulled me toward security, where understanding the attacker's perspective turns out to be one of the most useful skills a defender can have.</p>
               <p>I started my career in Nigeria, working across cybersecurity and network security for several years before coming to the UK to complete my <strong>MSc in Cybersecurity at Edinburgh Napier University</strong>. That move sharpened a lot of things, not just technically, but in terms of how I collaborate in cross-functional teams, how I communicate under pressure and how I translate complex findings into language that actually helps people make decisions.</p>
               <p>Today I work at <strong>Amdari in London as a SOC Analyst</strong>, where I monitor security events, investigate alerts and respond to incidents across multiple client environments. It is fast-paced, detail-heavy work and I find it genuinely rewarding. Outside of that I keep building, tools, labs, simulations, because the threat landscape does not stand still and neither does my learning.</p>
               <p>One thing that sets me apart is that I move comfortably between technical and non-technical audiences. I can walk an engineer through a MITRE ATT&CK-based investigation and then turn around and explain exactly what happened and what it means to someone who has never opened a terminal. That gap between technical depth and human clarity is something I have worked hard to close.</p>
@@ -600,9 +602,9 @@ export default function App() {
               <div className="cicon">💻</div>
               <div><div className="clinklabel">GitHub</div><div className="clinkval">github.com/cybernuel</div></div>
             </a>
-            <a href="https://www.linkedin.com/in/damilare-adegbite" target="_blank" className="clink">
+            <a href="https://www.linkedin.com/in/thedamilare" target="_blank" className="clink">
               <div className="cicon">🔗</div>
-              <div><div className="clinklabel">LinkedIn</div><div className="clinkval">linkedin.com/in/damilare-adegbite</div></div>
+              <div><div className="clinklabel">LinkedIn</div><div className="clinkval">LinkedIn.com/in/thedamilare</div></div>
             </a>
           </div>
         </div>

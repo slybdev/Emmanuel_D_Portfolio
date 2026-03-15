@@ -360,19 +360,6 @@ nav::before {
   }
 }
 
-.eyebrow::before {
-  content: '';
-  width: 1.5rem;
-  height: 1px;
-  background: var(--lime);
-}
-
-@media (min-width: 1024px) {
-  .eyebrow::before {
-    width: 2rem;
-  }
-}
-
 h1 {
   font-family: 'Bebas Neue', sans-serif;
   font-size: clamp(3.5rem, 12vw, 9.5rem);

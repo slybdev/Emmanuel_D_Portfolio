@@ -6,7 +6,7 @@ export function Competencies() {
       icon: "🛡️",
       title: "Cybersecurity Operations",
       color: "var(--lime)",
-      body: "Most of my career has been security work — monitoring threats, investigating incidents and testing defences before attackers find them. I know how attackers think because I have simulated their techniques in controlled environments, and I bring that offensive mindset into every defensive task I take on.",
+      body: "Most of my career has been security work, monitoring threats, investigating incidents and testing defences before attackers find them. I know how attackers think because I have simulated their techniques in controlled environments, and I bring that offensive mindset into every defensive task I take on.",
       list: [
         "Security Operations Centre monitoring and daily alert triage",
         "Incident detection, response, containment and post-incident reporting",

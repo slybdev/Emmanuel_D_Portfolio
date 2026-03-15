@@ -17,8 +17,7 @@ export function Hero() {
           transition={{ duration: 0.7, delay: 0.2 }}
           className="inline-flex items-center gap-3 font-mono text-[0.68rem] text-cyber-lime tracking-[0.15em] mb-8"
         >
-          <div className="w-8 h-px bg-cyber-lime" />
-          SOC Analyst · IT Professional · MSc Cybersecurity
+          SOC Analyst &nbsp;·&nbsp; Cybersecurity &nbsp;·&nbsp; IT Professional
         </motion.div>
 
         <motion.h1
