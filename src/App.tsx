@@ -264,7 +264,7 @@ export default function App() {
         </div>
         <div className="hleft">
           <div className="eyebrow">SOC Analyst &nbsp;·&nbsp; Cybersecurity &nbsp;·&nbsp; IT Professional</div>
-          <h1>EMMANUEL<span>D.</span></h1>
+          <h1>Emmanuel D.<span>ADEGBITE</span></h1>
           <div className="handle">// Cybernuel &nbsp;·&nbsp; London, United Kingdom</div>
           <p className="herobio">
             <strong>Six years of keeping systems secure, users supported and teams moving forward.</strong> I work as a SOC Analyst at Amdari in London, monitoring threats across client environments every day. I bring technical depth and the ability to explain what is happening clearly to anyone in the room, whether they are an engineer or a director.
