@@ -142,7 +142,7 @@ export default function App() {
     },
     {
       role: "Student Ambassador",
-      company: "Edinburgh Napier Uni",
+      company: "Edinburgh Napier University",
       badge: "COMMS",
       badgeClass: "bit",
       period: "November 2024 to November 2025",
@@ -279,7 +279,7 @@ export default function App() {
             <div className="statgrid">
               <div className="stat"><div className="statn">6+</div><div className="statl">Years in IT and Security</div></div>
               <div className="stat"><div className="statn">12</div><div className="statl">Active Certifications</div></div>
-              <div className="stat"><div className="statn">MSc</div><div className="statl">Cybersecurity, Edinburgh Napier</div></div>
+              <div className="stat"><div className="statn">MSc</div><div className="statl">Cybersecurity, Edinburgh Napier University</div></div>
               <div className="stat"><div className="statn">UK</div><div className="statl">London, Open to Relocation</div></div>
             </div>
             <div className="pills">
@@ -351,7 +351,7 @@ export default function App() {
             <div className="ccard c1">
               <div className="cicon">🛡️</div>
               <div className="ctitle">Cybersecurity Operations</div>
-              <p className="cbody">Most of my career has been security work — monitoring threats, investigating incidents and testing defences before attackers find them. I know how attackers think because I have simulated their techniques in controlled environments, and I bring that offensive mindset into every defensive task I take on.</p>
+              <p className="cbody">Most of my career has been security work, monitoring threats, investigating incidents and testing defences before attackers find them. I know how attackers think because I have simulated their techniques in controlled environments, and I bring that offensive mindset into every defensive task I take on.</p>
               <ul className="clist">
                 <li>Security Operations Centre monitoring and daily alert triage</li>
                 <li>Incident detection, response, containment and post-incident reporting</li>
