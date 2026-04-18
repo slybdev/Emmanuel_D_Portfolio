@@ -550,6 +550,32 @@ export default function App() {
               <div className="ptags"><span className="ptag">YARA</span><span className="ptag">Honeypot</span><span className="ptag">Phishing Lab</span><span className="ptag">Log Analysis</span><span className="ptag">Malware Research</span></div>
               <a href="https://github.com/cybernuel" target="_blank" className="plink">View on GitHub →</a>
             </div>
+
+            <div className="proj">
+            <div className="pnum">05</div>
+            <div className="picon">🛡️</div>
+            <div className="pname">Threat Hunting and Incident Analysis with Microsoft Sentinel</div>
+            <div className="pdesc">
+              Performed hands-on threat hunting and incident analysis using Microsoft Sentinel in a simulated enterprise environment. 
+              Focused on analysing identity, email and network activity to identify suspicious behaviour and understand how potential compromises unfold across systems.
+              
+              Investigated multiple security incidents including malicious inbox rule creation, affected user accounts, network beacon-like activity and repeated sign-in attempts against disabled accounts. 
+              Rather than treating alerts in isolation, I correlated events across different data sources to build a clearer picture of attacker behaviour.
+              
+              Applied a behaviour-driven approach inspired by MITRE ATT&CK to move beyond raw logs and focus on how attackers operate within an environment. 
+              This project strengthened my ability to connect signals, investigate incidents and think like a SOC analyst.
+            </div>
+            <div className="ptags">
+              <span className="ptag">Microsoft Sentinel</span>
+              <span className="ptag">Threat Hunting</span>
+              <span className="ptag">Incident Analysis</span>
+              <span className="ptag">Log Analysis</span>
+              <span className="ptag">MITRE ATT&CK</span>
+              <span className="ptag">KQL</span>
+            </div>
+            <a href="https://github.com/slybdev" target="_blank" className="plink">View on GitHub →</a>
+          </div>
+            
           </div>
         </div>
       </section>
