@@ -573,7 +573,7 @@ export default function App() {
               <span className="ptag">MITRE ATT&CK</span>
               <span className="ptag">KQL</span>
             </div>
-            <a href="https://github.com/slybdev" target="_blank" className="plink">View on GitHub →</a>
+            <a href="https://github.com/cybernuel" target="_blank" className="plink">View on GitHub →</a>
           </div>
             
           </div>
