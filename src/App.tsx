@@ -121,7 +121,7 @@ export default function App() {
         "Administered user accounts, group policies and access controls in <strong>Active Directory and Azure EntraID</strong> with GDPR compliance as a constant requirement, not an afterthought",
         "Used <strong>SCCM, Intune and Azure</strong> to manage the device estate, push software updates and improve overall system reliability across the organisation",
         "Wrote and maintained knowledge base articles that helped colleagues resolve common issues faster and gave end users the tools to self-serve where possible",
-        "Spotted patterns in recurring incidents, brought them to the team's attention and contributed to process changes that reduced repeat contacts and unnecessary downtime"
+        "Spotted patterns in recurring incidents, brought them to the team's attention and contributed to process changes that reduced repeat contacts and unnecessary downtime."
       ],
       kpis: [
         { n: "ITIL", l: "Framework Applied" },
